@@ -101,8 +101,8 @@
 
 <section>
   <h2>Контакти</h2>
-  <p>Instagram: @твійнік</p>
-  <p>Telegram: @твійнік</p>
+  <p>Instagram: @ardnulop</p>
+  <p>Telegram: @polundra777</p>
 </section>
 
 <footer>
