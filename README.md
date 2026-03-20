@@ -101,8 +101,8 @@
 
 <section>
   <h2>Контакти</h2>
-  <p>Instagram: @ardnulop</p>
-  <p>Telegram: @polundra777</p>
+  <p>IG: @ardnulop</p>
+  <p>TG: @polundra777</p>
 </section>
 
 <footer>
